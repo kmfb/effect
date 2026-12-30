@@ -1,5 +1,31 @@
 # effect
 
+## 4.2.4
+
+### Thanks to these issue reporters
+
+- @devangpratap for [#12612](https://github.com/Effect-TS/effect/issues/12612)
+- @chanmathew for [#12602](https://github.com/Effect-TS/effect/issues/12602)
+- @nick-inkeep for [#12430](https://github.com/Effect-TS/effect/issues/12430)
+
+### Patch Changes
+
+- [#12605](https://github.com/Effect-TS/effect/pull/12605) [`bc800cc`](https://github.com/Effect-TS/effect/commit/bc800ccbf3b5720ec5ecd7559d48a38daa81f8ba) - Fix `Array.take` reading the whole source, so it now returns for infinite iterables.
+
+- [#12615](https://github.com/Effect-TS/effect/pull/12615) [`24a4f64`](https://github.com/Effect-TS/effect/commit/24a4f6465094d8888d7b74ad5629a8ef1cd7d411) - Fix `HttpServerResponse.fileWeb` sending a wrong `Content-Length` for negative, fractional or `NaN` byte ranges on Deno and the default `HttpPlatform.layer`.
+
+- [#12614](https://github.com/Effect-TS/effect/pull/12614) [`40a1c94`](https://github.com/Effect-TS/effect/commit/40a1c943fba9c5860d192abfe2ff59e18eb78c0a) - Fix `Pool.reserve` leaving borrowers waiting below `max` after the item's lease closes, and opening extra items when the item is shared or invalidated.
+
+- [#12448](https://github.com/Effect-TS/effect/pull/12448) [`c026b9d`](https://github.com/Effect-TS/effect/commit/c026b9d4fd5d09367f2b1e0d940683abe1e4957a) - Fix `Prompt.Date` changing to the wrong month or losing the day when editing the month or year.
+
+- [#12617](https://github.com/Effect-TS/effect/pull/12617) [`bcf9cfa`](https://github.com/Effect-TS/effect/commit/bcf9cfa1662295152d1fbfb6da3ea93770b707bf) - Fix `SqlMessageStorage` reporting success for keyed messages it did not store on SQLite, or cut to fit the column on MySQL; both saves now fail, on MySQL unless strict SQL mode is turned off.
+
+- [#12438](https://github.com/Effect-TS/effect/pull/12438) [`5cf845f`](https://github.com/Effect-TS/effect/commit/5cf845fd0c1e89dbc944ac1d5c393a13496367ec) - Fix `catchTag`, `catchIf`, `catchFilter`, `catchReason` and their plural variants on `Stream` and `Channel` dropping the trace and other failures from unmatched causes.
+
+- [#12414](https://github.com/Effect-TS/effect/pull/12414) [`a40d812`](https://github.com/Effect-TS/effect/commit/a40d81281105b4436896318d73cadd8f1ed3160f) - Fix `Yaml.parse` and `Yaml.parseAll` accepting invalid plain scalars such as `owner: @team` or `description: > text`, and empty flow sequence entries such as `[a, , b]`.
+  
+  Documents that relied on this now fail to parse, including `SKILL.md` frontmatter, whose errors now give the reason and line. Quote the text (`owner: "@team"`) and write empty entries as `null`.
+
 ## 4.2.3
 
 ### Thanks to these issue reporters

@@ -1,5 +1,12 @@
 # @effect/chat-discord
 
+## 4.2.4
+
+### Patch Changes
+
+- Updated dependencies [[`bc800cc`](https://github.com/Effect-TS/effect/commit/bc800ccbf3b5720ec5ecd7559d48a38daa81f8ba), [`24a4f64`](https://github.com/Effect-TS/effect/commit/24a4f6465094d8888d7b74ad5629a8ef1cd7d411), [`40a1c94`](https://github.com/Effect-TS/effect/commit/40a1c943fba9c5860d192abfe2ff59e18eb78c0a), [`c026b9d`](https://github.com/Effect-TS/effect/commit/c026b9d4fd5d09367f2b1e0d940683abe1e4957a), [`bcf9cfa`](https://github.com/Effect-TS/effect/commit/bcf9cfa1662295152d1fbfb6da3ea93770b707bf), [`5cf845f`](https://github.com/Effect-TS/effect/commit/5cf845fd0c1e89dbc944ac1d5c393a13496367ec), [`a40d812`](https://github.com/Effect-TS/effect/commit/a40d81281105b4436896318d73cadd8f1ed3160f)]:
+  - effect@4.2.4
+
 ## 4.2.3
 
 ### Patch Changes

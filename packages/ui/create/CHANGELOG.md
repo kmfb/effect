@@ -1,5 +1,9 @@
 # create-effect-ui
 
+## 4.2.4
+
+No changes in this release.
+
 ## 4.2.3
 
 ### Patch Changes
